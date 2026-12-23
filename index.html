@@ -33,12 +33,13 @@
 <main>
 
 <h1>운명 — 개인정보처리방침</h1>
-<p class="updated">시행일 2026년 9월 4일 · 최종 수정 2026년 11월 7일 · <a href="#en">English</a></p>
+<p class="updated">시행일 2026년 9월 4일 · 최종 수정 2026년 12월 23일 · <a href="#en">English</a></p>
 
 <p><strong>운명</strong>(이하 "이 앱")은 사주·타로·주역·MBTI·별자리·바이오리듬을
 함께 읽어 주는 앱입니다. 이 앱은 <strong>이용자를 식별할 수 있는 정보를 수집하거나
-서버로 전송하지 않습니다.</strong> 이 앱에는 운영 서버가 없습니다. 웹판은
-방문 통계(사람을 가려낼 수 없는 페이지 조회 수, 3-1항)만 보냅니다.</p>
+운영자의 서버로 전송하지 않습니다.</strong> 계정도 없고, 이름·생년월일·풀이는 기기 밖으로
+보내지 않습니다. 운영자에게는 누구인지 알 수 없는 사용 통계(3-1항)만 보냅니다.
+광고가 보내는 것은 3항에 적었습니다.</p>
 
 <h2>1. 이 앱이 기기에 저장하는 것</h2>
 
@@ -53,6 +54,7 @@
   <tr><td>검사 결과</td><td>MBTI 유형</td><td>기기 내부 저장소</td></tr>
   <tr><td>앱 설정</td><td>화면 언어(한국어/영어), 메뉴 순서, 알림 켜짐 여부와 시각</td><td>기기 내부 저장소</td></tr>
   <tr><td>광고 제거 여부</td><td>광고 제거를 구매했는지 여부(예/아니오)</td><td>기기 내부 저장소</td></tr>
+  <tr><td>사용 통계</td><td>설치한 날짜(며칠째 쓰는지 기기 안에서 세는 데만 씀), 사용 통계 켜짐 여부</td><td>기기 내부 저장소</td></tr>
 </table>
 
 <p><strong>웹판</strong>(<a href="https://unmyung.papayago.kr">unmyung.papayago.kr</a>)에서도 같은
@@ -65,9 +67,11 @@
 <h2>2. 보관 기간과 파기</h2>
 
 <div class="box">
-  <p style="margin:0"><strong>이 앱을 삭제하면 위의 모든 정보가 함께 삭제되며,
-  복구할 수 없습니다.</strong> 어디에도 사본이 없기 때문입니다.
-  기기를 교체하셔도 정보는 따라가지 않습니다.</p>
+  <p style="margin:0"><strong>이 앱을 삭제하면 위의 정보가 기기에서 함께 삭제되며,
+  운영자의 서버에는 사본이 없습니다.</strong> 다만 기기의 Google 백업이 켜져
+  있으면 Android가 앱 데이터를 이용자의 Google 계정에 백업하고, 새 기기에서
+  복원될 수 있습니다. 이 백업은 Google이 처리하며 운영자는 볼 수 없습니다.
+  기기 설정에서 백업을 끄실 수 있습니다.</p>
 </div>
 
 <p>앱 안에서 프로필과 기록을 개별적으로 삭제하실 수도 있습니다. 삭제하면 즉시
@@ -104,17 +108,28 @@ Google의 처리 방침은
 <a href="https://www.aboutads.info/choices">aboutads.info</a>에서 다른 광고 사업자의
 쿠키도 거부할 수 있습니다. 웹판에서도 1항의 정보는 광고 사업자에게 전달되지 않습니다.</p>
 
-<h2>3-1. 웹판 방문 통계</h2>
-<p>웹판(unmyung.papayago.kr·papayago.kr)은 어느 페이지가 얼마나 읽히는지 알기 위해
-페이지 조회 수를 셉니다. 운영자가 직접 운영하는 통계 프로그램(GoatCounter,
-stats.papayago.kr)이 받으며, 다른 회사로 넘어가지 않습니다.
-<strong>쿠키를 쓰지 않고, 이용자를 가려낼 수 있는 정보를 저장하지 않습니다.</strong></p>
+<h2>3-1. 사용 통계</h2>
+<p>무엇이 쓸모 있는지 알고 고치기 위해, 누가 했는지는 모르게 횟수만 셉니다.
+운영자가 직접 운영하는 통계 프로그램(GoatCounter, stats.papayago.kr)이 받으며
+다른 회사로 넘어가지 않습니다.
+<strong>쿠키를 쓰지 않고, 이용자나 기기에 번호를 붙이지 않습니다.</strong></p>
+<p>안드로이드 앱(0.9.30 판부터)이 보내는 것</p>
 <ul>
-  <li>보내는 것: 페이지 주소(예: <code>/mbti</code>), 들어온 곳(검색·링크한 사이트), 브라우저·운영체제 종류, 화면 크기, 접속한 나라</li>
-  <li>보내지 않는 것: 1항의 정보(이름·생년월일·풀이·기록), 주소의 물음표 뒤 값</li>
-  <li>IP 주소는 나라를 알아내는 데만 쓰고 저장하지 않습니다.</li>
+  <li>연 화면의 이름(예: 토정비결)</li>
+  <li>누른 알림의 종류(예: 할 일 제안)</li>
+  <li>공유 단추를 누른 메뉴</li>
+  <li>설치한 지 1일·7일·30일째에 앱을 열었다는 사실(설치 날짜는 보내지 않음)</li>
 </ul>
-<p>안드로이드 앱은 방문 통계를 보내지 않습니다.</p>
+<p>웹판(unmyung.papayago.kr·papayago.kr)이 보내는 것</p>
+<ul>
+  <li>페이지 주소(예: <code>/mbti</code>), 들어온 곳(검색·링크한 사이트)</li>
+</ul>
+<p>둘 다 함께 전해지는 것: 운영체제·브라우저 종류, 화면 크기, 언어, 접속한 나라(일부 나라는 지역까지)</p>
+<p>보내지 않는 것: 1항의 정보(이름·생년월일·성별·풀이·기록), 광고 ID, 주소의 물음표 뒤 값</p>
+<p>IP 주소는 나라를 알아내고 같은 방문을 두 번 세지 않는 데 쓰며 통계에는 저장하지 않습니다.
+서버의 접속 기록에는 한 달 남짓 남을 수 있고, 장애와 공격을 확인하는 데만 씁니다.</p>
+<p><strong>끄기:</strong> 안드로이드 앱의 메뉴에서 「사용 통계」를 끄면 그때부터 아무것도 보내지 않습니다.
+꺼도 모든 기능을 그대로 쓰실 수 있습니다.</p>
 
 <h2>4. 인앱 결제</h2>
 
@@ -128,7 +143,7 @@ stats.papayago.kr)이 받으며, 다른 회사로 넘어가지 않습니다.
 
 <table>
   <tr><th>권한</th><th>용도</th></tr>
-  <tr><td><code>INTERNET</code></td><td>광고 표시와 결제. 풀이는 앱에 담긴 자료로 계산하므로 인터넷 없이도 동작합니다.</td></tr>
+  <tr><td><code>INTERNET</code></td><td>광고 표시와 결제, 사용 통계(3-1항). 풀이는 앱에 담긴 자료로 계산하므로 인터넷 없이도 동작합니다.</td></tr>
   <tr><td><code>POST_NOTIFICATIONS</code></td><td>오늘의 운세·토정비결 알림. 내 정보를 넣은 뒤 한 번 허락을 묻고, 거절하거나 앱 안에서 끄면 보내지 않습니다. 알림은 기기 안에서 예약되며 서버를 거치지 않습니다.</td></tr>
   <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>기기를 다시 켠 뒤 예약한 알림을 다시 걸기 위해</td></tr>
   <tr><td><code>VIBRATE</code></td><td>알림이 울릴 때 진동</td></tr>
@@ -148,7 +163,7 @@ stats.papayago.kr)이 받으며, 다른 회사로 넘어가지 않습니다.
 
 <p>이 앱은 이용자를 식별할 수 있는 정보를 서버에 보관하지 않으므로, 열람·정정·삭제
 요청의 대상이 되는 보관 정보가 없습니다. 기기에 저장된 정보는 <strong>이용자가
-앱 안에서 직접 확인·수정·삭제</strong>하실 수 있으며, 앱을 삭제하면 전부 지워집니다.</p>
+앱 안에서 직접 확인·수정·삭제</strong>하실 수 있으며, 앱을 삭제하면 기기에서 전부 지워집니다(Google 백업은 2항을 봐 주세요).</p>
 
 <h2>8. 방침의 변경</h2>
 
@@ -163,9 +178,9 @@ stats.papayago.kr)이 받으며, 다른 회사로 넘어가지 않습니다.
 <hr id="en">
 
 <h1 lang="en">Unmyung — Privacy Policy</h1>
-<p class="updated" lang="en">Effective September 4, 2026 · Last updated November 7, 2026</p>
+<p class="updated" lang="en">Effective September 4, 2026 · Last updated December 23, 2026</p>
 <div lang="en">
-<p><strong>Unmyung</strong> ("the app") reads Four Pillars (BaZi), tarot, I Ching, MBTI, star signs and biorhythms together. <strong>The app does not collect information that identifies you and sends nothing to a server.</strong> The app has no server. The web version sends only visit statistics (page view counts that cannot identify you, section 3-1).</p>
+<p><strong>Unmyung</strong> ("the app") reads Four Pillars (BaZi), tarot, I Ching, MBTI, star signs and biorhythms together. <strong>The app does not collect information that identifies you or send it to our server.</strong> There is no account, and your name, birth date and readings are never sent off your device by the app. The only thing sent to us is anonymous usage statistics (section 3-1). Ads are covered in section 3.</p>
 
 <h2>1. What the app stores on your device</h2>
 <p>What you enter and your history are stored <strong>only on your device</strong> (Android <code>SharedPreferences</code>). There is no account and no login.</p>
@@ -177,12 +192,13 @@ stats.papayago.kr)이 받으며, 다른 회사로 넘어가지 않습니다.
   <tr><td>Test results</td><td>MBTI type</td><td>On the device</td></tr>
   <tr><td>App settings</td><td>Display language (Korean/English), menu order, notification on/off and time</td><td>On the device</td></tr>
   <tr><td>Ad removal</td><td>Whether ad removal was purchased (yes/no)</td><td>On the device</td></tr>
+  <tr><td>Usage statistics</td><td>Install date (used only on your device to count how many days you have had the app); whether usage statistics are on</td><td>On the device</td></tr>
 </table>
 <p>The <strong>web version</strong> (<a href="https://unmyung.papayago.kr">unmyung.papayago.kr</a>) stores the same items <strong>only in your browser</strong> (local storage). Nothing is sent to a server, and clearing the site's data in your browser deletes it.</p>
 <p>This information is used <strong>only to show readings on screen</strong>. It is not used for anything else and is not shared with anyone.</p>
 
 <h2>2. How long it is kept</h2>
-<div class="box">Deleting the app deletes all of the information above, and it cannot be recovered, because no copy exists anywhere. It does not move with you to a new device.</div>
+<div class="box">Deleting the app deletes the information above from your device, and no copy is kept on our servers. If Google backup is turned on for your device, however, Android backs up app data to your Google account and it may be restored on a new device. Google handles this backup and we cannot see it. You can turn backup off in your device settings.</div>
 <p>You can also delete profiles and history inside the app; they are removed from the device immediately.</p>
 
 <h2>3. Advertising</h2>
@@ -198,14 +214,23 @@ stats.papayago.kr)이 받으며, 다른 회사로 넘어가지 않습니다.
 <p>On the <strong>web version</strong>, article pages (such as Day Pillar readings) show <strong>Google AdSense</strong> ads. Google and its partners use cookies to serve ads based on your visits to this and other sites. You can turn off personalized ads in <a href="https://adssettings.google.com">Google Ads Settings</a>, and opt out of other vendors' cookies at <a href="https://www.aboutads.info/choices">aboutads.info</a>. The information in section 1 is not passed to advertisers on the web either.</p>
 <p>The app does not sell your personal information. It has none to sell.</p>
 
-<h2>3-1. Web visit statistics</h2>
-<p>The web version (unmyung.papayago.kr, papayago.kr) counts page views to learn which pages are read. The counts go to a statistics program run by the developer (GoatCounter, stats.papayago.kr) and are not passed to any other company. <strong>It uses no cookies and stores nothing that identifies you.</strong></p>
+<h2>3-1. Usage statistics</h2>
+<p>We count how often things are used, without knowing who used them, so we can improve what is useful. The counts go to a statistics program we run ourselves (GoatCounter, stats.papayago.kr) and are not passed to any other company. <strong>It uses no cookies and assigns no number to you or your device.</strong></p>
+<p>Sent by the Android app (from version 0.9.30)</p>
 <ul>
-  <li>Sent: the page address (e.g. <code>/mbti</code>), where you came from (search engine or linking site), browser and OS type, screen size, country</li>
-  <li>Not sent: the information in section 1 (name, birth date, readings, history), or anything after the "?" in the address</li>
-  <li>Your IP address is used only to find the country and is not stored.</li>
+  <li>The name of the screen you open (e.g. Tojeong Bigyeol)</li>
+  <li>The type of notification you tap (e.g. a suggestion for the day)</li>
+  <li>The menu where you tap Share</li>
+  <li>That the app was opened on day 1, 7 or 30 after installing (the install date itself is not sent)</li>
 </ul>
-<p>The Android app does not send visit statistics.</p>
+<p>Sent by the web version (unmyung.papayago.kr, papayago.kr)</p>
+<ul>
+  <li>The page address (e.g. <code>/mbti</code>) and where you came from (search engine or linking site)</li>
+</ul>
+<p>Received with both: OS and browser type, screen size, language, and country (region for some countries)</p>
+<p>Not sent: the information in section 1 (name, birth date, sex, readings, history), your advertising ID, or anything after the "?" in an address</p>
+<p>Your IP address is used to find the country and to avoid counting the same visit twice, and is not stored in the statistics. It may remain in server access logs for about a month, which we use only to investigate faults and attacks.</p>
+<p><strong>Turning it off:</strong> switch off "Usage statistics" in the Android app's menu and nothing more is sent. Every feature keeps working.</p>
 
 <h2>4. In-app purchases</h2>
 <p>The app sells <strong>one product, ad removal</strong>, as a one-time Google Play in-app purchase. Once bought, it stays active on the same Google account; to do that, the app stores only whether it was purchased (yes/no) on your device. <strong>Google Play</strong> handles payment, and the app never sees your card or other payment details. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> for how payments are handled.</p>
@@ -213,7 +238,7 @@ stats.papayago.kr)이 받으며, 다른 회사로 넘어가지 않습니다.
 <h2>5. Permissions</h2>
 <table>
   <tr><th>Permission</th><th>Used for</th></tr>
-  <tr><td><code>INTERNET</code></td><td>Showing ads and processing payment. Readings are computed from data inside the app and work without internet.</td></tr>
+  <tr><td><code>INTERNET</code></td><td>Showing ads, processing payment, and usage statistics (section 3-1). Readings are computed from data inside the app and work without internet.</td></tr>
   <tr><td><code>POST_NOTIFICATIONS</code></td><td>Daily fortune and Tojeong notifications. The app asks once after you add your details, and sends none if you refuse or turn them off in the app. Notifications are scheduled on your device and do not go through a server.</td></tr>
   <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>Setting scheduled notifications again after the device restarts</td></tr>
   <tr><td><code>VIBRATE</code></td><td>Vibrating when a notification arrives</td></tr>
@@ -226,7 +251,7 @@ stats.papayago.kr)이 받으며, 다른 회사로 넘어가지 않습니다.
 <p>The app is not directed at children under 13 and does not knowingly collect their information. The target age declared on Google Play is 13 and over.</p>
 
 <h2>7. Your rights</h2>
-<p>Because the app keeps no identifying information on a server, there is no stored data to request access to, correct or delete. You can view, edit and delete what is on your device <strong>inside the app</strong>, and deleting the app removes all of it.</p>
+<p>Because the app keeps no identifying information on a server, there is no stored data to request access to, correct or delete. You can view, edit and delete what is on your device <strong>inside the app</strong>, and deleting the app removes all of it from the device (see section 2 for Google backup).</p>
 
 <h2>8. Changes</h2>
 <p>If this policy changes, the change and its effective date will be posted on this page. Important changes, such as collecting new kinds of information, will also be announced in the app.</p>
@@ -236,7 +261,7 @@ stats.papayago.kr)이 받으며, 다른 회사로 넘어가지 않습니다.
 </div>
 
 <footer>
-운명 (Unmyung) · 개인정보처리방침 · Privacy Policy · 시행일 2026-09-04 · 최종 수정 2026-10-19
+운명 (Unmyung) · 개인정보처리방침 · Privacy Policy · 시행일 2026-09-04 · 최종 수정 2026-12-23
 </footer>
 
 </main>
